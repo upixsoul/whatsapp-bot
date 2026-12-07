@@ -307,7 +307,7 @@ docker ps   # verify all three containers are Up
     <li>Go to <a href="https://platform.openai.com/" style="color:#58a6ff">https://platform.openai.com/</a></li>
     <li>Create an API key</li>
     <li>Add billing (pay-as-you-go tokens)</li>
-    <li>Use the key in the Typebot "Ask Model" block (or via a compatible provider such as upixsoul)</li>
+    <li>Use the key in the Typebot "Ask Model" block (or via a compatible provider)</li>
 </ol>
 
 <h2 id="typebot-flow">8. Build the Typebot Flow</h2>
@@ -347,7 +347,7 @@ flowchart TD
 </div>
 
 <ol>
-    <li><strong>Start</strong> → Text: "Hola, soy un bot de prueba, ¿cuál es tu nombre?"</li>
+    <li><strong>Start</strong> → Text: "Hello, I am a test bot; what is your name?"</li>
     <li>Capture name in variable <code>userName</code></li>
     <li>Menu options:
         <ul>
@@ -404,10 +404,10 @@ try {
 <h3>Ask Model (OpenAI) prompt example</h3>
 <div class="card">
     <strong>Message:</strong><br>
-    con la informacion de {{lista_pdfs}} ayudame a decidir que poliza necesito y que numero debo marcar considerando que ocurrio este insidente {{incidente_b}}
+    Using the information in {{lista_pdfs}}, help me decide which policy I need and which number I should call, given that this incident—{{incidente_b}}—has occurred.
     <br><br>
     <strong>Instructions:</strong><br>
-    Eres un asistente virtual que responde en español.
+    You are a virtual assistant that responds in Spanish.
 </div>
 
 <h2 id="integration">9. Connect Typebot to Evolution</h2>
